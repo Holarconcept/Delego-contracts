@@ -5,6 +5,8 @@ import sys
 import json
 import time
 
+import utils.transport
+import utils.session
 def resolve_file(filepath):
     if not os.path.exists(filepath):
         return
